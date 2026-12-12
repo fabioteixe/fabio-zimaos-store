@@ -1,0 +1,67 @@
+name: fabio-store-seerr
+services:
+  seerr-init:
+    image: alpine:3.22
+    container_name: fabio-store-seerr-init
+    user: "0:0"
+    volumes:
+      - type: bind
+        source: /DATA/AppData/FabioStore/Seerr/config
+        target: /config
+    command: ["sh", "-c", "mkdir -p /config && chown -R 1000:1000 /config"]
+    restart: "no"
+  seerr:
+    image: ghcr.io/seerr-team/seerr:latest
+    container_name: fabio-store-seerr
+    init: true
+    depends_on:
+      seerr-init:
+        condition: service_completed_successfully
+    environment:
+      TZ: Europe/Lisbon
+      LOG_LEVEL: info
+      PORT: "5055"
+    ports:
+      - target: 5055
+        published: "15055"
+        protocol: tcp
+    volumes:
+      - type: bind
+        source: /DATA/AppData/FabioStore/Seerr/config
+        target: /app/config
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:5055/api/v1/settings/public"]
+      start_period: 20s
+      timeout: 3s
+      interval: 15s
+      retries: 3
+    security_opt:
+      - no-new-privileges
+    cap_drop:
+      - ALL
+    restart: unless-stopped
+x-casaos:
+  id: com.fabioteixe.seerr
+  main: seerr
+  index: /
+  port_map: "15055"
+  scheme: http
+  icon: https://raw.githubusercontent.com/seerr-team/seerr/develop/public/logo_full.svg
+  title:
+    en_US: Seerr
+    pt_PT: Seerr
+  tagline:
+    en_US: Media discovery and request management.
+    pt_PT: Descoberta multimédia e gestão de pedidos.
+  description:
+    en_US: Standalone Seerr instance with isolated configuration and a dedicated host port. It is not pre-connected to any existing Jellyfin, Sonarr or Radarr installation.
+    pt_PT: Instância independente do Seerr, com configuração isolada e porta própria. Não fica pré-ligada a instalações existentes de Jellyfin, Sonarr ou Radarr.
+  author: Fabio
+  developer: Seerr Team
+  category: Media
+  architectures:
+    - amd64
+  version: "1.0.0"
+  website: https://seerr.dev/
+  repo: https://github.com/seerr-team/seerr
+  docs: https://docs.seerr.dev/

@@ -1,6 +1,6 @@
 {
   "id": "com.fabioteixe.jellyfin",
   "title": "Jellyfin",
-  "description": "Instância independente do Jellyfin, com configuração e cache separados. Este pacote inicial não monta pastas multimédia nem ativa transcodificação por hardware; configura essas opções deliberadamente depois da instalação.",
-  "tagline": "O teu servidor multimédia pessoal."
+  "tagline": "O teu servidor multimédia pessoal.",
+  "description": "Instância independente do Jellyfin, com configuração e cache separados. Este pacote inicial não monta pastas multimédia nem ativa transcodificação por hardware; configura essas opções deliberadamente depois da instalação."
 }

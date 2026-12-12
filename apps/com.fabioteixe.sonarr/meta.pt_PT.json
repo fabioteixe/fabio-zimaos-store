@@ -1,6 +1,6 @@
 {
   "id": "com.fabioteixe.sonarr",
   "title": "Sonarr",
-  "description": "Instância independente do Sonarr, com configuração isolada e porta própria. Não monta nem liga pastas multimédia, downloads ou outros serviços existentes.",
-  "tagline": "Gestor de coleções de séries de televisão."
+  "tagline": "Gestor de coleções de séries de televisão.",
+  "description": "Instância independente do Sonarr, com configuração isolada e porta própria. Não monta nem liga pastas multimédia, downloads ou outros serviços existentes."
 }

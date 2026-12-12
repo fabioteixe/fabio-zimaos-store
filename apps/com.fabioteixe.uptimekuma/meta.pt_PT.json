@@ -1,6 +1,6 @@
 {
   "id": "com.fabioteixe.uptimekuma",
   "title": "Uptime Kuma",
-  "description": "Instância independente do Uptime Kuma 2, com diretório de dados local próprio e porta dedicada.",
-  "tagline": "Monitorização de serviços autoalojada."
+  "tagline": "Monitorização de serviços autoalojada.",
+  "description": "Instância independente do Uptime Kuma 2, com diretório de dados local próprio e porta dedicada."
 }

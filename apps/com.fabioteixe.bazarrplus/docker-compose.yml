@@ -1,0 +1,40 @@
+name: fabio-store-bazarr-plus
+services:
+  bazarr:
+    image: ghcr.io/lavx/bazarr:latest
+    container_name: fabio-store-bazarr-plus
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      TZ: Europe/Lisbon
+    ports:
+      - target: 6767
+        published: "16767"
+        protocol: tcp
+    volumes:
+      - type: bind
+        source: /DATA/AppData/FabioStore/BazarrPlus/config
+        target: /config
+    read_only: true
+    tmpfs:
+      - /tmp:size=512m
+    cap_drop:
+      - ALL
+    cap_add:
+      - CHOWN
+      - SETUID
+      - SETGID
+    security_opt:
+      - no-new-privileges:true
+    restart: unless-stopped
+x-casaos:
+  id: com.fabioteixe.bazarrplus
+  main: bazarr
+  index: /
+  port_map: "16767"
+  scheme: http
+  icon: https://raw.githubusercontent.com/fabioteixe/fabio-zimaos-store/gh-pages/apps/com.fabioteixe.bazarrplus/assets/icon.png
+  title:
+    en_US: Bazarr Plus
+    pt_PT: Bazarr Plus
+  version: "1.0.0"

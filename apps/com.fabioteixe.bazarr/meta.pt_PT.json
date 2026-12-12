@@ -1,6 +1,0 @@
-{
-  "id": "com.fabioteixe.bazarr",
-  "title": "Bazarr",
-  "description": "Instância independente do Bazarr, com configuração isolada e porta própria. Não monta pastas multimédia nem se liga às instalações existentes de Sonarr/Radarr.",
-  "tagline": "Aplicação complementar para gerir e descarregar legendas."
-}

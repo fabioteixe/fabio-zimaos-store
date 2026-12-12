@@ -1,0 +1,23 @@
+{
+  "tagline": "Advanced subtitle manager with on-demand search and automation.",
+  "description": "Bazarr+ by LavX. Search subtitles on demand or automate downloads, synchronization and translation. Runs independently with isolated configuration and no existing media folders or services mounted.",
+  "author": "Fabio",
+  "developer": "LavX",
+  "category": "Media",
+  "architectures": [
+    "amd64"
+  ],
+  "website": "https://lavx.github.io/bazarr/",
+  "repo": "https://github.com/LavX/bazarr",
+  "title": "Bazarr Plus",
+  "base_url": "https://raw.githubusercontent.com/fabioteixe/fabio-zimaos-store/gh-pages",
+  "id": "com.fabioteixe.bazarrplus",
+  "version": "1.0.0",
+  "categories": [
+    "media"
+  ],
+  "min_memory": 0,
+  "min_image_size": {
+    "amd64": 433792560
+  }
+}

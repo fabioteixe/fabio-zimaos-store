@@ -1,27 +1,27 @@
 {
   "version": 2,
-  "updated_at": "2026-12-12T12:04:11Z",
+  "updated_at": "2026-12-12T12:14:47Z",
   "app_count": 8,
   "base_url": "https://raw.githubusercontent.com/fabioteixe/fabio-zimaos-store/gh-pages",
   "apps": [
     {
-      "id": "com.fabioteixe.bazarr",
-      "title": "Bazarr",
-      "tagline": "Companion application for managing and downloading subtitles.",
+      "id": "com.fabioteixe.bazarrplus",
+      "title": "Bazarr Plus",
+      "tagline": "Advanced subtitle manager with on-demand search and automation.",
       "category": "Media",
       "categories": [
         "media"
       ],
       "author": "Fabio",
-      "developer": "Bazarr Team",
+      "developer": "LavX",
       "architectures": [
         "amd64"
       ],
-      "icon": "/apps/com.fabioteixe.bazarr/assets/icon.png",
+      "icon": "/apps/com.fabioteixe.bazarrplus/assets/icon.png",
       "thumbnail": "",
-      "compose_url": "/apps/com.fabioteixe.bazarr/docker-compose.yml",
-      "meta_url": "/apps/com.fabioteixe.bazarr/meta.json",
-      "content_hash": "07ae2268",
+      "compose_url": "/apps/com.fabioteixe.bazarrplus/docker-compose.yml",
+      "meta_url": "/apps/com.fabioteixe.bazarrplus/meta.json",
+      "content_hash": "688b8144",
       "version": "1.0.0"
     },
     {
@@ -41,7 +41,7 @@
       "thumbnail": "",
       "compose_url": "/apps/com.fabioteixe.jellyfin/docker-compose.yml",
       "meta_url": "/apps/com.fabioteixe.jellyfin/meta.json",
-      "content_hash": "88a9dbe7",
+      "content_hash": "f0e45169",
       "version": "1.0.0"
     },
     {
@@ -61,7 +61,7 @@
       "thumbnail": "",
       "compose_url": "/apps/com.fabioteixe.plekt/docker-compose.yml",
       "meta_url": "/apps/com.fabioteixe.plekt/meta.json",
-      "content_hash": "cdb1652b",
+      "content_hash": "86a7ff4e",
       "version": "2.5.0"
     },
     {
@@ -81,7 +81,7 @@
       "thumbnail": "",
       "compose_url": "/apps/com.fabioteixe.prowlarr/docker-compose.yml",
       "meta_url": "/apps/com.fabioteixe.prowlarr/meta.json",
-      "content_hash": "d1e44da2",
+      "content_hash": "b4958f51",
       "version": "1.0.0"
     },
     {
@@ -101,7 +101,7 @@
       "thumbnail": "",
       "compose_url": "/apps/com.fabioteixe.radarr/docker-compose.yml",
       "meta_url": "/apps/com.fabioteixe.radarr/meta.json",
-      "content_hash": "0d58b918",
+      "content_hash": "8a2e9c17",
       "version": "1.0.0"
     },
     {
@@ -121,7 +121,7 @@
       "thumbnail": "",
       "compose_url": "/apps/com.fabioteixe.seerr/docker-compose.yml",
       "meta_url": "/apps/com.fabioteixe.seerr/meta.json",
-      "content_hash": "b3a5116d",
+      "content_hash": "b78433f7",
       "version": "1.0.0"
     },
     {
@@ -141,7 +141,7 @@
       "thumbnail": "",
       "compose_url": "/apps/com.fabioteixe.sonarr/docker-compose.yml",
       "meta_url": "/apps/com.fabioteixe.sonarr/meta.json",
-      "content_hash": "33cca485",
+      "content_hash": "17416197",
       "version": "1.0.0"
     },
     {
@@ -161,7 +161,7 @@
       "thumbnail": "",
       "compose_url": "/apps/com.fabioteixe.uptimekuma/docker-compose.yml",
       "meta_url": "/apps/com.fabioteixe.uptimekuma/meta.json",
-      "content_hash": "ad011092",
+      "content_hash": "f1e63354",
       "version": "1.0.0"
     }
   ]

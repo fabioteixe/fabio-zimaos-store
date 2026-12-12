@@ -1,9 +1,9 @@
 {
   "apps": [
     {
-      "id": "com.fabioteixe.bazarr",
-      "tagline": "Aplicação complementar para gerir e descarregar legendas.",
-      "title": "Bazarr"
+      "id": "com.fabioteixe.bazarrplus",
+      "tagline": "Gestor avançado de legendas com pesquisa a pedido e automatização.",
+      "title": "Bazarr Plus"
     },
     {
       "id": "com.fabioteixe.jellyfin",

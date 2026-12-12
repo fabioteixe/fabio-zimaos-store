@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-12T11:23:29Z",
+  "updated_at": "2026-12-12T11:23:37Z",
   "app_count": 1,
   "base_url": "https://cdn.jsdelivr.net/gh/fabioteixe/fabio-zimaos-store@gh-pages",
   "apps": [
@@ -21,7 +21,7 @@
       "thumbnail": "",
       "compose_url": "/apps/com.fabioteixe.plekt/docker-compose.yml",
       "meta_url": "/apps/com.fabioteixe.plekt/meta.json",
-      "content_hash": "3e95b97a",
+      "content_hash": "52096bd7",
       "version": "2.5.0"
     }
   ]

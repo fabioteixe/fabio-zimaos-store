@@ -1,0 +1,38 @@
+name: fabio-store-uptime-kuma
+services:
+  uptime-kuma:
+    image: louislam/uptime-kuma:2
+    container_name: fabio-store-uptime-kuma
+    ports:
+      - target: 3001
+        published: "13001"
+        protocol: tcp
+    volumes:
+      - type: bind
+        source: /DATA/AppData/FabioStore/Uptime-Kuma/data
+        target: /app/data
+    restart: unless-stopped
+x-casaos:
+  id: com.fabioteixe.uptimekuma
+  main: uptime-kuma
+  index: /
+  port_map: "13001"
+  scheme: http
+  icon: https://raw.githubusercontent.com/louislam/uptime-kuma/master/public/icon.svg
+  title:
+    en_US: Uptime Kuma
+    pt_PT: Uptime Kuma
+  tagline:
+    en_US: Self-hosted service monitoring.
+    pt_PT: Monitorização de serviços autoalojada.
+  description:
+    en_US: Standalone Uptime Kuma 2 instance with its own local data directory and a dedicated host port.
+    pt_PT: Instância independente do Uptime Kuma 2, com diretório de dados local próprio e porta dedicada.
+  author: Fabio
+  developer: Uptime Kuma Team
+  category: Productivity
+  architectures:
+    - amd64
+  version: "1.0.0"
+  website: https://uptime.kuma.pet/
+  repo: https://github.com/louislam/uptime-kuma

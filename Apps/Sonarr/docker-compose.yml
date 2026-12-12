@@ -1,0 +1,42 @@
+name: fabio-store-sonarr
+services:
+  sonarr:
+    image: lscr.io/linuxserver/sonarr:latest
+    container_name: fabio-store-sonarr
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      TZ: Europe/Lisbon
+    ports:
+      - target: 8989
+        published: "18989"
+        protocol: tcp
+    volumes:
+      - type: bind
+        source: /DATA/AppData/FabioStore/Sonarr/config
+        target: /config
+    restart: unless-stopped
+x-casaos:
+  id: com.fabioteixe.sonarr
+  main: sonarr
+  index: /
+  port_map: "18989"
+  scheme: http
+  icon: https://raw.githubusercontent.com/Sonarr/Sonarr/develop/Logo/Sonarr.svg
+  title:
+    en_US: Sonarr
+    pt_PT: Sonarr
+  tagline:
+    en_US: TV series collection manager.
+    pt_PT: Gestor de coleções de séries de televisão.
+  description:
+    en_US: Standalone Sonarr instance with isolated configuration and a dedicated port. No existing media, download folders or other services are mounted or connected.
+    pt_PT: Instância independente do Sonarr, com configuração isolada e porta própria. Não monta nem liga pastas multimédia, downloads ou outros serviços existentes.
+  author: Fabio
+  developer: Sonarr Team
+  category: Media
+  architectures:
+    - amd64
+  version: "1.0.0"
+  website: https://sonarr.tv/
+  repo: https://github.com/Sonarr/Sonarr

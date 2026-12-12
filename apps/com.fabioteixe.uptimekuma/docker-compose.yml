@@ -1,0 +1,25 @@
+name: fabio-store-uptime-kuma
+services:
+  uptime-kuma:
+    image: louislam/uptime-kuma:2
+    container_name: fabio-store-uptime-kuma
+    ports:
+      - target: 3001
+        published: "13001"
+        protocol: tcp
+    volumes:
+      - type: bind
+        source: /DATA/AppData/FabioStore/Uptime-Kuma/data
+        target: /app/data
+    restart: unless-stopped
+x-casaos:
+  id: com.fabioteixe.uptimekuma
+  main: uptime-kuma
+  index: /
+  port_map: "13001"
+  scheme: http
+  icon: https://cdn.jsdelivr.net/gh/fabioteixe/fabio-zimaos-store@gh-pages/apps/com.fabioteixe.uptimekuma/assets/icon.svg
+  title:
+    en_US: Uptime Kuma
+    pt_PT: Uptime Kuma
+  version: "1.0.0"

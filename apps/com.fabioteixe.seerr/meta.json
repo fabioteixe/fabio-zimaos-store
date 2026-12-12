@@ -1,0 +1,24 @@
+{
+  "tagline": "Media discovery and request management.",
+  "description": "Standalone Seerr instance with isolated configuration and a dedicated host port. It is not pre-connected to any existing Jellyfin, Sonarr or Radarr installation.",
+  "author": "Fabio",
+  "developer": "Seerr Team",
+  "category": "Media",
+  "architectures": [
+    "amd64"
+  ],
+  "website": "https://seerr.dev/",
+  "repo": "https://github.com/seerr-team/seerr",
+  "docs": "https://docs.seerr.dev/",
+  "title": "Seerr",
+  "base_url": "https://cdn.jsdelivr.net/gh/fabioteixe/fabio-zimaos-store@gh-pages",
+  "id": "com.fabioteixe.seerr",
+  "version": "1.0.0",
+  "categories": [
+    "media"
+  ],
+  "min_memory": 0,
+  "min_image_size": {
+    "amd64": 150626085
+  }
+}

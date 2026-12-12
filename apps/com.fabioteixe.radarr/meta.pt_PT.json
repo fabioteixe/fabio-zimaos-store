@@ -1,0 +1,6 @@
+{
+  "id": "com.fabioteixe.radarr",
+  "title": "Radarr",
+  "tagline": "Gestor de coleções de filmes.",
+  "description": "Instância independente do Radarr, com configuração isolada e porta própria. Não monta nem liga pastas multimédia, downloads ou outros serviços existentes."
+}

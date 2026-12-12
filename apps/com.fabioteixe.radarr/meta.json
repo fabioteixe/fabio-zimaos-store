@@ -1,0 +1,23 @@
+{
+  "tagline": "Movie collection manager.",
+  "description": "Standalone Radarr instance with isolated configuration and a dedicated port. No existing media, download folders or other services are mounted or connected.",
+  "author": "Fabio",
+  "developer": "Radarr Team",
+  "category": "Media",
+  "architectures": [
+    "amd64"
+  ],
+  "website": "https://radarr.video/",
+  "repo": "https://github.com/Radarr/Radarr",
+  "title": "Radarr",
+  "base_url": "https://cdn.jsdelivr.net/gh/fabioteixe/fabio-zimaos-store@gh-pages",
+  "id": "com.fabioteixe.radarr",
+  "version": "1.0.0",
+  "categories": [
+    "media"
+  ],
+  "min_memory": 0,
+  "min_image_size": {
+    "amd64": 97013681
+  }
+}

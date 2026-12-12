@@ -1,0 +1,23 @@
+{
+  "tagline": "Self-hosted service monitoring.",
+  "description": "Standalone Uptime Kuma 2 instance with its own local data directory and a dedicated host port.",
+  "author": "Fabio",
+  "developer": "Uptime Kuma Team",
+  "category": "Productivity",
+  "architectures": [
+    "amd64"
+  ],
+  "website": "https://uptime.kuma.pet/",
+  "repo": "https://github.com/louislam/uptime-kuma",
+  "title": "Uptime Kuma",
+  "base_url": "https://cdn.jsdelivr.net/gh/fabioteixe/fabio-zimaos-store@gh-pages",
+  "id": "com.fabioteixe.uptimekuma",
+  "version": "1.0.0",
+  "categories": [
+    "productivity"
+  ],
+  "min_memory": 0,
+  "min_image_size": {
+    "amd64": 618894870
+  }
+}

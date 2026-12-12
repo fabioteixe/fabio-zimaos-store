@@ -1,0 +1,28 @@
+name: fabio-store-jellyfin
+services:
+  jellyfin:
+    image: jellyfin/jellyfin:latest
+    container_name: fabio-store-jellyfin
+    ports:
+      - target: 8096
+        published: "18096"
+        protocol: tcp
+    volumes:
+      - type: bind
+        source: /DATA/AppData/FabioStore/Jellyfin/config
+        target: /config
+      - type: bind
+        source: /DATA/AppData/FabioStore/Jellyfin/cache
+        target: /cache
+    restart: unless-stopped
+x-casaos:
+  id: com.fabioteixe.jellyfin
+  main: jellyfin
+  index: /
+  port_map: "18096"
+  scheme: http
+  icon: https://cdn.jsdelivr.net/gh/fabioteixe/fabio-zimaos-store@gh-pages/apps/com.fabioteixe.jellyfin/assets/icon.svg
+  title:
+    en_US: Jellyfin
+    pt_PT: Jellyfin
+  version: "1.0.0"

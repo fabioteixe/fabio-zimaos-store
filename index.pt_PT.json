@@ -1,9 +1,44 @@
 {
   "apps": [
     {
+      "id": "com.fabioteixe.bazarr",
+      "tagline": "Aplicação complementar para gerir e descarregar legendas.",
+      "title": "Bazarr"
+    },
+    {
+      "id": "com.fabioteixe.jellyfin",
+      "tagline": "O teu servidor multimédia pessoal.",
+      "title": "Jellyfin"
+    },
+    {
       "id": "com.fabioteixe.plekt",
       "tagline": "Sincroniza o histórico de visualização entre servidores multimédia.",
       "title": "Plekt"
+    },
+    {
+      "id": "com.fabioteixe.prowlarr",
+      "tagline": "Gestor de indexadores para o ecossistema *arr.",
+      "title": "Prowlarr"
+    },
+    {
+      "id": "com.fabioteixe.radarr",
+      "tagline": "Gestor de coleções de filmes.",
+      "title": "Radarr"
+    },
+    {
+      "id": "com.fabioteixe.seerr",
+      "tagline": "Descoberta multimédia e gestão de pedidos.",
+      "title": "Seerr"
+    },
+    {
+      "id": "com.fabioteixe.sonarr",
+      "tagline": "Gestor de coleções de séries de televisão.",
+      "title": "Sonarr"
+    },
+    {
+      "id": "com.fabioteixe.uptimekuma",
+      "tagline": "Monitorização de serviços autoalojada.",
+      "title": "Uptime Kuma"
     }
   ]
 }

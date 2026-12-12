@@ -1,0 +1,23 @@
+{
+  "tagline": "Your media, your server.",
+  "description": "Standalone Jellyfin instance with separate configuration and cache. This safe starter package does not mount media folders or enable hardware transcoding; configure those deliberately after installation.",
+  "author": "Fabio",
+  "developer": "Jellyfin Project",
+  "category": "Media",
+  "architectures": [
+    "amd64"
+  ],
+  "website": "https://jellyfin.org/",
+  "repo": "https://github.com/jellyfin/jellyfin",
+  "title": "Jellyfin",
+  "base_url": "https://cdn.jsdelivr.net/gh/fabioteixe/fabio-zimaos-store@gh-pages",
+  "id": "com.fabioteixe.jellyfin",
+  "version": "1.0.0",
+  "categories": [
+    "media"
+  ],
+  "min_memory": 0,
+  "min_image_size": {
+    "amd64": 751045433
+  }
+}

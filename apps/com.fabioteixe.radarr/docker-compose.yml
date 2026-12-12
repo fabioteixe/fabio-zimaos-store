@@ -1,0 +1,29 @@
+name: fabio-store-radarr
+services:
+  radarr:
+    image: lscr.io/linuxserver/radarr:latest
+    container_name: fabio-store-radarr
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      TZ: Europe/Lisbon
+    ports:
+      - target: 7878
+        published: "17878"
+        protocol: tcp
+    volumes:
+      - type: bind
+        source: /DATA/AppData/FabioStore/Radarr/config
+        target: /config
+    restart: unless-stopped
+x-casaos:
+  id: com.fabioteixe.radarr
+  main: radarr
+  index: /
+  port_map: "17878"
+  scheme: http
+  icon: https://cdn.jsdelivr.net/gh/fabioteixe/fabio-zimaos-store@gh-pages/apps/com.fabioteixe.radarr/assets/icon.svg
+  title:
+    en_US: Radarr
+    pt_PT: Radarr
+  version: "1.0.0"

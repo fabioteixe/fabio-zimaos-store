@@ -1,9 +1,49 @@
 {
   "version": 2,
-  "updated_at": "2026-12-12T11:42:20Z",
-  "app_count": 1,
+  "updated_at": "2026-12-12T11:50:51Z",
+  "app_count": 8,
   "base_url": "https://cdn.jsdelivr.net/gh/fabioteixe/fabio-zimaos-store@gh-pages",
   "apps": [
+    {
+      "id": "com.fabioteixe.bazarr",
+      "title": "Bazarr",
+      "tagline": "Companion application for managing and downloading subtitles.",
+      "category": "Media",
+      "categories": [
+        "media"
+      ],
+      "author": "Fabio",
+      "developer": "Bazarr Team",
+      "architectures": [
+        "amd64"
+      ],
+      "icon": "/apps/com.fabioteixe.bazarr/assets/icon.png",
+      "thumbnail": "",
+      "compose_url": "/apps/com.fabioteixe.bazarr/docker-compose.yml",
+      "meta_url": "/apps/com.fabioteixe.bazarr/meta.json",
+      "content_hash": "5821eb21",
+      "version": "1.0.0"
+    },
+    {
+      "id": "com.fabioteixe.jellyfin",
+      "title": "Jellyfin",
+      "tagline": "Your media, your server.",
+      "category": "Media",
+      "categories": [
+        "media"
+      ],
+      "author": "Fabio",
+      "developer": "Jellyfin Project",
+      "architectures": [
+        "amd64"
+      ],
+      "icon": "/apps/com.fabioteixe.jellyfin/assets/icon.svg",
+      "thumbnail": "",
+      "compose_url": "/apps/com.fabioteixe.jellyfin/docker-compose.yml",
+      "meta_url": "/apps/com.fabioteixe.jellyfin/meta.json",
+      "content_hash": "6aea2377",
+      "version": "1.0.0"
+    },
     {
       "id": "com.fabioteixe.plekt",
       "title": "Plekt",
@@ -23,6 +63,106 @@
       "meta_url": "/apps/com.fabioteixe.plekt/meta.json",
       "content_hash": "6b233844",
       "version": "2.5.0"
+    },
+    {
+      "id": "com.fabioteixe.prowlarr",
+      "title": "Prowlarr",
+      "tagline": "Indexer manager for the *arr ecosystem.",
+      "category": "Media",
+      "categories": [
+        "media"
+      ],
+      "author": "Fabio",
+      "developer": "Prowlarr Team",
+      "architectures": [
+        "amd64"
+      ],
+      "icon": "/apps/com.fabioteixe.prowlarr/assets/icon.svg",
+      "thumbnail": "",
+      "compose_url": "/apps/com.fabioteixe.prowlarr/docker-compose.yml",
+      "meta_url": "/apps/com.fabioteixe.prowlarr/meta.json",
+      "content_hash": "f0d1f077",
+      "version": "1.0.0"
+    },
+    {
+      "id": "com.fabioteixe.radarr",
+      "title": "Radarr",
+      "tagline": "Movie collection manager.",
+      "category": "Media",
+      "categories": [
+        "media"
+      ],
+      "author": "Fabio",
+      "developer": "Radarr Team",
+      "architectures": [
+        "amd64"
+      ],
+      "icon": "/apps/com.fabioteixe.radarr/assets/icon.svg",
+      "thumbnail": "",
+      "compose_url": "/apps/com.fabioteixe.radarr/docker-compose.yml",
+      "meta_url": "/apps/com.fabioteixe.radarr/meta.json",
+      "content_hash": "e1494875",
+      "version": "1.0.0"
+    },
+    {
+      "id": "com.fabioteixe.seerr",
+      "title": "Seerr",
+      "tagline": "Media discovery and request management.",
+      "category": "Media",
+      "categories": [
+        "media"
+      ],
+      "author": "Fabio",
+      "developer": "Seerr Team",
+      "architectures": [
+        "amd64"
+      ],
+      "icon": "/apps/com.fabioteixe.seerr/assets/icon.svg",
+      "thumbnail": "",
+      "compose_url": "/apps/com.fabioteixe.seerr/docker-compose.yml",
+      "meta_url": "/apps/com.fabioteixe.seerr/meta.json",
+      "content_hash": "21305c9e",
+      "version": "1.0.0"
+    },
+    {
+      "id": "com.fabioteixe.sonarr",
+      "title": "Sonarr",
+      "tagline": "TV series collection manager.",
+      "category": "Media",
+      "categories": [
+        "media"
+      ],
+      "author": "Fabio",
+      "developer": "Sonarr Team",
+      "architectures": [
+        "amd64"
+      ],
+      "icon": "/apps/com.fabioteixe.sonarr/assets/icon.svg",
+      "thumbnail": "",
+      "compose_url": "/apps/com.fabioteixe.sonarr/docker-compose.yml",
+      "meta_url": "/apps/com.fabioteixe.sonarr/meta.json",
+      "content_hash": "8698753d",
+      "version": "1.0.0"
+    },
+    {
+      "id": "com.fabioteixe.uptimekuma",
+      "title": "Uptime Kuma",
+      "tagline": "Self-hosted service monitoring.",
+      "category": "Productivity",
+      "categories": [
+        "productivity"
+      ],
+      "author": "Fabio",
+      "developer": "Uptime Kuma Team",
+      "architectures": [
+        "amd64"
+      ],
+      "icon": "/apps/com.fabioteixe.uptimekuma/assets/icon.svg",
+      "thumbnail": "",
+      "compose_url": "/apps/com.fabioteixe.uptimekuma/docker-compose.yml",
+      "meta_url": "/apps/com.fabioteixe.uptimekuma/meta.json",
+      "content_hash": "cabba862",
+      "version": "1.0.0"
     }
   ]
 }

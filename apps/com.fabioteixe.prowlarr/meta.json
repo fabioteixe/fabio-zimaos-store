@@ -1,0 +1,23 @@
+{
+  "tagline": "Indexer manager for the *arr ecosystem.",
+  "description": "Standalone Prowlarr instance with isolated configuration and a dedicated port. It is not connected to existing Sonarr or Radarr instances.",
+  "author": "Fabio",
+  "developer": "Prowlarr Team",
+  "category": "Media",
+  "architectures": [
+    "amd64"
+  ],
+  "website": "https://prowlarr.com/",
+  "repo": "https://github.com/Prowlarr/Prowlarr",
+  "title": "Prowlarr",
+  "base_url": "https://cdn.jsdelivr.net/gh/fabioteixe/fabio-zimaos-store@gh-pages",
+  "id": "com.fabioteixe.prowlarr",
+  "version": "1.0.0",
+  "categories": [
+    "media"
+  ],
+  "min_memory": 0,
+  "min_image_size": {
+    "amd64": 85004693
+  }
+}

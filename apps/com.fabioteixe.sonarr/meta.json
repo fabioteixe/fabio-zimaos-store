@@ -1,0 +1,23 @@
+{
+  "tagline": "TV series collection manager.",
+  "description": "Standalone Sonarr instance with isolated configuration and a dedicated port. No existing media, download folders or other services are mounted or connected.",
+  "author": "Fabio",
+  "developer": "Sonarr Team",
+  "category": "Media",
+  "architectures": [
+    "amd64"
+  ],
+  "website": "https://sonarr.tv/",
+  "repo": "https://github.com/Sonarr/Sonarr",
+  "title": "Sonarr",
+  "base_url": "https://cdn.jsdelivr.net/gh/fabioteixe/fabio-zimaos-store@gh-pages",
+  "id": "com.fabioteixe.sonarr",
+  "version": "1.0.0",
+  "categories": [
+    "media"
+  ],
+  "min_memory": 0,
+  "min_image_size": {
+    "amd64": 87869751
+  }
+}

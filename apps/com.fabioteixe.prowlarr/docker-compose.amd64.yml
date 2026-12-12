@@ -1,0 +1,29 @@
+name: fabio-store-prowlarr
+services:
+  prowlarr:
+    image: lscr.io/linuxserver/prowlarr:latest@sha256:dd1955e22e17c7a82d6b4c5768dd5d825134f2881f3fcca86d6cead79e27921f
+    container_name: fabio-store-prowlarr
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      TZ: Europe/Lisbon
+    ports:
+      - target: 9696
+        published: "19696"
+        protocol: tcp
+    volumes:
+      - type: bind
+        source: /DATA/AppData/FabioStore/Prowlarr/config
+        target: /config
+    restart: unless-stopped
+x-casaos:
+  id: com.fabioteixe.prowlarr
+  main: prowlarr
+  index: /
+  port_map: "19696"
+  scheme: http
+  icon: https://cdn.jsdelivr.net/gh/fabioteixe/fabio-zimaos-store@gh-pages/apps/com.fabioteixe.prowlarr/assets/icon.svg
+  title:
+    en_US: Prowlarr
+    pt_PT: Prowlarr
+  version: "1.0.0"

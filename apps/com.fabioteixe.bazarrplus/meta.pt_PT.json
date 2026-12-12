@@ -1,6 +1,6 @@
 {
   "id": "com.fabioteixe.bazarrplus",
   "title": "Bazarr Plus",
-  "tagline": "Gestor avançado de legendas com pesquisa a pedido e automatização.",
-  "description": "Bazarr+ da LavX. Pesquisa legendas a pedido ou automatiza transferências, sincronização e tradução. Funciona de forma independente, com configuração isolada e sem montar pastas multimédia ou serviços existentes."
+  "description": "Bazarr+ da LavX. Pesquisa legendas a pedido ou automatiza transferências, sincronização e tradução. Funciona de forma independente, com configuração isolada e sem montar pastas multimédia ou serviços existentes.",
+  "tagline": "Gestor avançado de legendas com pesquisa a pedido e automatização."
 }

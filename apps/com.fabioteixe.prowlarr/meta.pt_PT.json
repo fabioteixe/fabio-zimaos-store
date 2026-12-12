@@ -1,6 +1,6 @@
 {
   "id": "com.fabioteixe.prowlarr",
   "title": "Prowlarr",
-  "tagline": "Gestor de indexadores para o ecossistema *arr.",
-  "description": "Instância independente do Prowlarr, com configuração isolada e porta própria. Não fica ligada às instalações existentes de Sonarr ou Radarr."
+  "description": "Instância independente do Prowlarr, com configuração isolada e porta própria. Não fica ligada às instalações existentes de Sonarr ou Radarr.",
+  "tagline": "Gestor de indexadores para o ecossistema *arr."
 }

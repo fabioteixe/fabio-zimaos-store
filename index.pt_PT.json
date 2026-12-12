@@ -2,43 +2,43 @@
   "apps": [
     {
       "id": "com.fabioteixe.bazarrplus",
-      "tagline": "Gestor avançado de legendas com pesquisa a pedido e automatização.",
-      "title": "Bazarr Plus"
+      "title": "Bazarr Plus",
+      "tagline": "Gestor avançado de legendas com pesquisa a pedido e automatização."
     },
     {
       "id": "com.fabioteixe.jellyfin",
-      "tagline": "O teu servidor multimédia pessoal.",
-      "title": "Jellyfin"
+      "title": "Jellyfin",
+      "tagline": "O teu servidor multimédia pessoal."
     },
     {
       "id": "com.fabioteixe.plekt",
-      "tagline": "Sincroniza o histórico de visualização entre servidores multimédia.",
-      "title": "Plekt"
+      "title": "Plekt",
+      "tagline": "Sincroniza o histórico de visualização entre servidores multimédia."
     },
     {
       "id": "com.fabioteixe.prowlarr",
-      "tagline": "Gestor de indexadores para o ecossistema *arr.",
-      "title": "Prowlarr"
+      "title": "Prowlarr",
+      "tagline": "Gestor de indexadores para o ecossistema *arr."
     },
     {
       "id": "com.fabioteixe.radarr",
-      "tagline": "Gestor de coleções de filmes.",
-      "title": "Radarr"
+      "title": "Radarr",
+      "tagline": "Gestor de coleções de filmes."
     },
     {
       "id": "com.fabioteixe.seerr",
-      "tagline": "Descoberta multimédia e gestão de pedidos.",
-      "title": "Seerr"
+      "title": "Seerr",
+      "tagline": "Descoberta multimédia e gestão de pedidos."
     },
     {
       "id": "com.fabioteixe.sonarr",
-      "tagline": "Gestor de coleções de séries de televisão.",
-      "title": "Sonarr"
+      "title": "Sonarr",
+      "tagline": "Gestor de coleções de séries de televisão."
     },
     {
       "id": "com.fabioteixe.uptimekuma",
-      "tagline": "Monitorização de serviços autoalojada.",
-      "title": "Uptime Kuma"
+      "title": "Uptime Kuma",
+      "tagline": "Monitorização de serviços autoalojada."
     }
   ]
 }

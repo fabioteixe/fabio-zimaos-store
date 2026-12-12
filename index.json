@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-12T12:14:47Z",
+  "updated_at": "2026-12-12T12:24:50Z",
   "app_count": 8,
   "base_url": "https://raw.githubusercontent.com/fabioteixe/fabio-zimaos-store/gh-pages",
   "apps": [
@@ -21,7 +21,7 @@
       "thumbnail": "",
       "compose_url": "/apps/com.fabioteixe.bazarrplus/docker-compose.yml",
       "meta_url": "/apps/com.fabioteixe.bazarrplus/meta.json",
-      "content_hash": "688b8144",
+      "content_hash": "d407d81b",
       "version": "1.0.0"
     },
     {
@@ -41,7 +41,7 @@
       "thumbnail": "",
       "compose_url": "/apps/com.fabioteixe.jellyfin/docker-compose.yml",
       "meta_url": "/apps/com.fabioteixe.jellyfin/meta.json",
-      "content_hash": "f0e45169",
+      "content_hash": "88a9dbe7",
       "version": "1.0.0"
     },
     {
@@ -61,7 +61,7 @@
       "thumbnail": "",
       "compose_url": "/apps/com.fabioteixe.plekt/docker-compose.yml",
       "meta_url": "/apps/com.fabioteixe.plekt/meta.json",
-      "content_hash": "86a7ff4e",
+      "content_hash": "cdb1652b",
       "version": "2.5.0"
     },
     {
@@ -81,7 +81,7 @@
       "thumbnail": "",
       "compose_url": "/apps/com.fabioteixe.prowlarr/docker-compose.yml",
       "meta_url": "/apps/com.fabioteixe.prowlarr/meta.json",
-      "content_hash": "b4958f51",
+      "content_hash": "d1e44da2",
       "version": "1.0.0"
     },
     {
@@ -101,7 +101,7 @@
       "thumbnail": "",
       "compose_url": "/apps/com.fabioteixe.radarr/docker-compose.yml",
       "meta_url": "/apps/com.fabioteixe.radarr/meta.json",
-      "content_hash": "8a2e9c17",
+      "content_hash": "0d58b918",
       "version": "1.0.0"
     },
     {
@@ -121,7 +121,7 @@
       "thumbnail": "",
       "compose_url": "/apps/com.fabioteixe.seerr/docker-compose.yml",
       "meta_url": "/apps/com.fabioteixe.seerr/meta.json",
-      "content_hash": "b78433f7",
+      "content_hash": "b3a5116d",
       "version": "1.0.0"
     },
     {
@@ -141,7 +141,7 @@
       "thumbnail": "",
       "compose_url": "/apps/com.fabioteixe.sonarr/docker-compose.yml",
       "meta_url": "/apps/com.fabioteixe.sonarr/meta.json",
-      "content_hash": "17416197",
+      "content_hash": "33cca485",
       "version": "1.0.0"
     },
     {
@@ -161,7 +161,7 @@
       "thumbnail": "",
       "compose_url": "/apps/com.fabioteixe.uptimekuma/docker-compose.yml",
       "meta_url": "/apps/com.fabioteixe.uptimekuma/meta.json",
-      "content_hash": "f1e63354",
+      "content_hash": "ad011092",
       "version": "1.0.0"
     }
   ]

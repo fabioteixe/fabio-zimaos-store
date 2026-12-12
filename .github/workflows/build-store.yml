@@ -1,0 +1,28 @@
+name: Build ZimaOS Store
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Build ZimaOS v2 store
+        uses: IceWhaleTech/build-appstore-action@v1
+        with:
+          source: .
+          output: dist
+          base-url: https://cdn.jsdelivr.net/gh/${{ github.repository }}@gh-pages
+      - name: Upload generated store
+        uses: actions/upload-artifact@v4
+        with:
+          name: zimaos-store-dist
+          path: dist/

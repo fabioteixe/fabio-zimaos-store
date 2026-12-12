@@ -1,0 +1,42 @@
+name: fabio-store-radarr
+services:
+  radarr:
+    image: lscr.io/linuxserver/radarr:latest
+    container_name: fabio-store-radarr
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      TZ: Europe/Lisbon
+    ports:
+      - target: 7878
+        published: "17878"
+        protocol: tcp
+    volumes:
+      - type: bind
+        source: /DATA/AppData/FabioStore/Radarr/config
+        target: /config
+    restart: unless-stopped
+x-casaos:
+  id: com.fabioteixe.radarr
+  main: radarr
+  index: /
+  port_map: "17878"
+  scheme: http
+  icon: https://raw.githubusercontent.com/Radarr/Radarr/develop/Logo/Radarr.svg
+  title:
+    en_US: Radarr
+    pt_PT: Radarr
+  tagline:
+    en_US: Movie collection manager.
+    pt_PT: Gestor de coleções de filmes.
+  description:
+    en_US: Standalone Radarr instance with isolated configuration and a dedicated port. No existing media, download folders or other services are mounted or connected.
+    pt_PT: Instância independente do Radarr, com configuração isolada e porta própria. Não monta nem liga pastas multimédia, downloads ou outros serviços existentes.
+  author: Fabio
+  developer: Radarr Team
+  category: Media
+  architectures:
+    - amd64
+  version: "1.0.0"
+  website: https://radarr.video/
+  repo: https://github.com/Radarr/Radarr

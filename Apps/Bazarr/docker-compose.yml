@@ -1,0 +1,42 @@
+name: fabio-store-bazarr
+services:
+  bazarr:
+    image: lscr.io/linuxserver/bazarr:latest
+    container_name: fabio-store-bazarr
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      TZ: Europe/Lisbon
+    ports:
+      - target: 6767
+        published: "16767"
+        protocol: tcp
+    volumes:
+      - type: bind
+        source: /DATA/AppData/FabioStore/Bazarr/config
+        target: /config
+    restart: unless-stopped
+x-casaos:
+  id: com.fabioteixe.bazarr
+  main: bazarr
+  index: /
+  port_map: "16767"
+  scheme: http
+  icon: https://raw.githubusercontent.com/morpheus65535/bazarr/master/frontend/public/images/logo128.png
+  title:
+    en_US: Bazarr
+    pt_PT: Bazarr
+  tagline:
+    en_US: Companion application for managing and downloading subtitles.
+    pt_PT: Aplicação complementar para gerir e descarregar legendas.
+  description:
+    en_US: Standalone Bazarr instance with isolated configuration and a dedicated port. No media folders or existing Sonarr/Radarr services are mounted or connected.
+    pt_PT: Instância independente do Bazarr, com configuração isolada e porta própria. Não monta pastas multimédia nem se liga às instalações existentes de Sonarr/Radarr.
+  author: Fabio
+  developer: Bazarr Team
+  category: Media
+  architectures:
+    - amd64
+  version: "1.0.0"
+  website: https://www.bazarr.media/
+  repo: https://github.com/morpheus65535/bazarr

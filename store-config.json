@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "store_id": "fabio-zimaos-store",
+  "name": {
+    "en_US": "Fabio ZimaOS Store",
+    "pt_PT": "Loja ZimaOS do Fabio"
+  },
+  "description": {
+    "en_US": "Personal collection of ZimaOS applications maintained by Fabio.",
+    "pt_PT": "Coleção pessoal de aplicações ZimaOS mantida pelo Fabio."
+  },
+  "maintainer": "fabioteixe",
+  "url": "https://github.com/fabioteixe/fabio-zimaos-store"
+}

@@ -20,7 +20,7 @@ jobs:
         with:
           source: .
           output: dist
-          base-url: https://cdn.jsdelivr.net/gh/${{ github.repository }}@gh-pages
+          base-url: https://raw.githubusercontent.com/${{ github.repository }}/gh-pages
       - name: Publish store files
         if: github.event_name != 'pull_request'
         uses: peaceiris/actions-gh-pages@v4

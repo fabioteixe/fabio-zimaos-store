@@ -1,0 +1,42 @@
+name: fabio-store-prowlarr
+services:
+  prowlarr:
+    image: lscr.io/linuxserver/prowlarr:latest
+    container_name: fabio-store-prowlarr
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      TZ: Europe/Lisbon
+    ports:
+      - target: 9696
+        published: "19696"
+        protocol: tcp
+    volumes:
+      - type: bind
+        source: /DATA/AppData/FabioStore/Prowlarr/config
+        target: /config
+    restart: unless-stopped
+x-casaos:
+  id: com.fabioteixe.prowlarr
+  main: prowlarr
+  index: /
+  port_map: "19696"
+  scheme: http
+  icon: https://raw.githubusercontent.com/Prowlarr/Prowlarr/develop/Logo/Prowlarr.svg
+  title:
+    en_US: Prowlarr
+    pt_PT: Prowlarr
+  tagline:
+    en_US: Indexer manager for the *arr ecosystem.
+    pt_PT: Gestor de indexadores para o ecossistema *arr.
+  description:
+    en_US: Standalone Prowlarr instance with isolated configuration and a dedicated port. It is not connected to existing Sonarr or Radarr instances.
+    pt_PT: Instância independente do Prowlarr, com configuração isolada e porta própria. Não fica ligada às instalações existentes de Sonarr ou Radarr.
+  author: Fabio
+  developer: Prowlarr Team
+  category: Media
+  architectures:
+    - amd64
+  version: "1.0.0"
+  website: https://prowlarr.com/
+  repo: https://github.com/Prowlarr/Prowlarr

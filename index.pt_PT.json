@@ -2,8 +2,8 @@
   "apps": [
     {
       "id": "com.fabioteixe.plekt",
-      "title": "Plekt",
-      "tagline": "Sincroniza o histórico de visualização entre servidores multimédia."
+      "tagline": "Sincroniza o histórico de visualização entre servidores multimédia.",
+      "title": "Plekt"
     }
   ]
 }

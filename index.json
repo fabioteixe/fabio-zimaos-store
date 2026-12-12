@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "updated_at": "2026-12-12T11:23:29Z",
+  "app_count": 1,
+  "base_url": "https://cdn.jsdelivr.net/gh/fabioteixe/fabio-zimaos-store@gh-pages",
+  "apps": [
+    {
+      "id": "com.fabioteixe.plekt",
+      "title": "Plekt",
+      "tagline": "Sync watch history across media servers.",
+      "category": "Media",
+      "categories": [
+        "media"
+      ],
+      "author": "Fabio",
+      "developer": "Lasikiewicz",
+      "architectures": [
+        "amd64"
+      ],
+      "icon": "/apps/com.fabioteixe.plekt/assets/icon.svg",
+      "thumbnail": "",
+      "compose_url": "/apps/com.fabioteixe.plekt/docker-compose.yml",
+      "meta_url": "/apps/com.fabioteixe.plekt/meta.json",
+      "content_hash": "3e95b97a",
+      "version": "2.5.0"
+    }
+  ]
+}

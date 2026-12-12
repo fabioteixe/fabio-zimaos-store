@@ -1,0 +1,22 @@
+{
+  "tagline": "Sync watch history across media servers.",
+  "description": "Self-hosted watch-history and media-server synchronization. Persistent data is stored in /DATA/plekt.",
+  "author": "Fabio",
+  "developer": "Lasikiewicz",
+  "category": "Media",
+  "architectures": [
+    "amd64"
+  ],
+  "repo": "https://github.com/Lasikiewicz/plekt",
+  "title": "Plekt",
+  "base_url": "https://cdn.jsdelivr.net/gh/fabioteixe/fabio-zimaos-store@gh-pages",
+  "id": "com.fabioteixe.plekt",
+  "version": "2.5.0",
+  "categories": [
+    "media"
+  ],
+  "min_memory": 0,
+  "min_image_size": {
+    "amd64": 98059564
+  }
+}

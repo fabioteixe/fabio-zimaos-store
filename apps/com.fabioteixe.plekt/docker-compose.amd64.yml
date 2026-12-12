@@ -1,0 +1,29 @@
+name: plekt
+services:
+  plekt:
+    image: ghcr.io/lasikiewicz/plekt:2.5.0@sha256:57718e71761d0a5895cb0a3918408c7d7890f933b861b7a8bd84af467eeb471d
+    container_name: plekt
+    ports:
+      - target: 5055
+        published: "5057"
+        protocol: tcp
+    volumes:
+      - type: bind
+        source: /DATA/plekt
+        target: /data
+    environment:
+      PLEKT_PUBLISHED_PORT: "5057"
+      ADMIN_USERNAME: admin
+      BUILD_CHANNEL: release
+    restart: unless-stopped
+x-casaos:
+  id: com.fabioteixe.plekt
+  main: plekt
+  index: /
+  port_map: "5057"
+  scheme: http
+  icon: https://cdn.jsdelivr.net/gh/fabioteixe/fabio-zimaos-store@gh-pages/apps/com.fabioteixe.plekt/assets/icon.svg
+  title:
+    en_US: Plekt
+    pt_PT: Plekt
+  version: "2.5.0"

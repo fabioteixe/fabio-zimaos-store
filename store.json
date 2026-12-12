@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "store_id": "fabio-zimaos-store",
+  "name": "Fabio ZimaOS Store",
+  "description": "Personal collection of ZimaOS applications maintained by Fabio.",
+  "maintainer": "fabioteixe",
+  "url": "https://github.com/fabioteixe/fabio-zimaos-store"
+}

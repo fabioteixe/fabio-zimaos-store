@@ -1,0 +1,1 @@
+ghcr.io/lasikiewicz/plekt:2.5.0 sha256:57718e71761d0a5895cb0a3918408c7d7890f933b861b7a8bd84af467eeb471d

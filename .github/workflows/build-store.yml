@@ -1,4 +1,4 @@
-name: Build ZimaOS Store
+name: Build and Publish ZimaOS Store
 
 on:
   push:
@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -21,8 +21,10 @@ jobs:
           source: .
           output: dist
           base-url: https://cdn.jsdelivr.net/gh/${{ github.repository }}@gh-pages
-      - name: Upload generated store
-        uses: actions/upload-artifact@v4
+      - name: Publish store files
+        if: github.event_name != 'pull_request'
+        uses: peaceiris/actions-gh-pages@v4
         with:
-          name: zimaos-store-dist
-          path: dist/
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: gh-pages
+          publish_dir: ./dist

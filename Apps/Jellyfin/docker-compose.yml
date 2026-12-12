@@ -21,7 +21,7 @@ x-casaos:
   index: /
   port_map: "18096"
   scheme: http
-  icon: https://raw.githubusercontent.com/jellyfin/jellyfin-ux/master/branding/SVG/icon-solid.svg
+  icon: https://raw.githubusercontent.com/jellyfin/jellyfin-ux/master/branding/SVG/icon-solid-android.svg
   title:
     en_US: Jellyfin
     pt_PT: Jellyfin

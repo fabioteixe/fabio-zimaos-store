@@ -1,8 +1,8 @@
-name: fabio-store-bazarr
+name: fabio-store-bazarr-plus
 services:
   bazarr:
-    image: lscr.io/linuxserver/bazarr:latest
-    container_name: fabio-store-bazarr
+    image: ghcr.io/lavx/bazarr:latest
+    container_name: fabio-store-bazarr-plus
     environment:
       PUID: "1000"
       PGID: "1000"
@@ -13,30 +13,41 @@ services:
         protocol: tcp
     volumes:
       - type: bind
-        source: /DATA/AppData/FabioStore/Bazarr/config
+        source: /DATA/AppData/FabioStore/BazarrPlus/config
         target: /config
+    read_only: true
+    tmpfs:
+      - /tmp:size=512m
+    cap_drop:
+      - ALL
+    cap_add:
+      - CHOWN
+      - SETUID
+      - SETGID
+    security_opt:
+      - no-new-privileges:true
     restart: unless-stopped
 x-casaos:
-  id: com.fabioteixe.bazarr
+  id: com.fabioteixe.bazarrplus
   main: bazarr
   index: /
   port_map: "16767"
   scheme: http
   icon: https://raw.githubusercontent.com/morpheus65535/bazarr/master/frontend/public/images/logo128.png
   title:
-    en_US: Bazarr
-    pt_PT: Bazarr
+    en_US: Bazarr Plus
+    pt_PT: Bazarr Plus
   tagline:
-    en_US: Companion application for managing and downloading subtitles.
-    pt_PT: Aplicação complementar para gerir e descarregar legendas.
+    en_US: Advanced subtitle manager with on-demand search and automation.
+    pt_PT: Gestor avançado de legendas com pesquisa a pedido e automatização.
   description:
-    en_US: Standalone Bazarr instance with isolated configuration and a dedicated port. No media folders or existing Sonarr/Radarr services are mounted or connected.
-    pt_PT: Instância independente do Bazarr, com configuração isolada e porta própria. Não monta pastas multimédia nem se liga às instalações existentes de Sonarr/Radarr.
+    en_US: Bazarr+ by LavX. Search subtitles on demand or automate downloads, synchronization and translation. Runs independently with isolated configuration and no existing media folders or services mounted.
+    pt_PT: Bazarr+ da LavX. Pesquisa legendas a pedido ou automatiza transferências, sincronização e tradução. Funciona de forma independente, com configuração isolada e sem montar pastas multimédia ou serviços existentes.
   author: Fabio
-  developer: Bazarr Team
+  developer: LavX
   category: Media
   architectures:
     - amd64
   version: "1.0.0"
-  website: https://www.bazarr.media/
-  repo: https://github.com/morpheus65535/bazarr
+  website: https://lavx.github.io/bazarr/
+  repo: https://github.com/LavX/bazarr

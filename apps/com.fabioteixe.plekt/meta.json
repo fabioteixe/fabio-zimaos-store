@@ -9,7 +9,7 @@
   ],
   "repo": "https://github.com/Lasikiewicz/plekt",
   "title": "Plekt",
-  "base_url": "https://cdn.jsdelivr.net/gh/fabioteixe/fabio-zimaos-store@gh-pages",
+  "base_url": "https://raw.githubusercontent.com/fabioteixe/fabio-zimaos-store/gh-pages",
   "id": "com.fabioteixe.plekt",
   "version": "2.5.0",
   "categories": [

@@ -10,7 +10,7 @@
   "website": "https://sonarr.tv/",
   "repo": "https://github.com/Sonarr/Sonarr",
   "title": "Sonarr",
-  "base_url": "https://cdn.jsdelivr.net/gh/fabioteixe/fabio-zimaos-store@gh-pages",
+  "base_url": "https://raw.githubusercontent.com/fabioteixe/fabio-zimaos-store/gh-pages",
   "id": "com.fabioteixe.sonarr",
   "version": "1.0.0",
   "categories": [

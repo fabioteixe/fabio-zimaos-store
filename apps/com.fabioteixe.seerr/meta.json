@@ -11,7 +11,7 @@
   "repo": "https://github.com/seerr-team/seerr",
   "docs": "https://docs.seerr.dev/",
   "title": "Seerr",
-  "base_url": "https://cdn.jsdelivr.net/gh/fabioteixe/fabio-zimaos-store@gh-pages",
+  "base_url": "https://raw.githubusercontent.com/fabioteixe/fabio-zimaos-store/gh-pages",
   "id": "com.fabioteixe.seerr",
   "version": "1.0.0",
   "categories": [

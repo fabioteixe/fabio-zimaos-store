@@ -22,7 +22,7 @@ x-casaos:
   index: /
   port_map: "19696"
   scheme: http
-  icon: https://cdn.jsdelivr.net/gh/fabioteixe/fabio-zimaos-store@gh-pages/apps/com.fabioteixe.prowlarr/assets/icon.svg
+  icon: https://raw.githubusercontent.com/fabioteixe/fabio-zimaos-store/gh-pages/apps/com.fabioteixe.prowlarr/assets/icon.svg
   title:
     en_US: Prowlarr
     pt_PT: Prowlarr

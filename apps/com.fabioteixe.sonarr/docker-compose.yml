@@ -22,7 +22,7 @@ x-casaos:
   index: /
   port_map: "18989"
   scheme: http
-  icon: https://cdn.jsdelivr.net/gh/fabioteixe/fabio-zimaos-store@gh-pages/apps/com.fabioteixe.sonarr/assets/icon.svg
+  icon: https://raw.githubusercontent.com/fabioteixe/fabio-zimaos-store/gh-pages/apps/com.fabioteixe.sonarr/assets/icon.svg
   title:
     en_US: Sonarr
     pt_PT: Sonarr

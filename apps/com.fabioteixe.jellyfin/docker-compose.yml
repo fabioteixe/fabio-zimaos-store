@@ -21,7 +21,7 @@ x-casaos:
   index: /
   port_map: "18096"
   scheme: http
-  icon: https://cdn.jsdelivr.net/gh/fabioteixe/fabio-zimaos-store@gh-pages/apps/com.fabioteixe.jellyfin/assets/icon.svg
+  icon: https://raw.githubusercontent.com/fabioteixe/fabio-zimaos-store/gh-pages/apps/com.fabioteixe.jellyfin/assets/icon.svg
   title:
     en_US: Jellyfin
     pt_PT: Jellyfin

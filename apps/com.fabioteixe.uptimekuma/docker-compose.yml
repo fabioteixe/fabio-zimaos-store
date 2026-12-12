@@ -18,7 +18,7 @@ x-casaos:
   index: /
   port_map: "13001"
   scheme: http
-  icon: https://cdn.jsdelivr.net/gh/fabioteixe/fabio-zimaos-store@gh-pages/apps/com.fabioteixe.uptimekuma/assets/icon.svg
+  icon: https://raw.githubusercontent.com/fabioteixe/fabio-zimaos-store/gh-pages/apps/com.fabioteixe.uptimekuma/assets/icon.svg
   title:
     en_US: Uptime Kuma
     pt_PT: Uptime Kuma

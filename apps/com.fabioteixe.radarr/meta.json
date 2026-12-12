@@ -10,7 +10,7 @@
   "website": "https://radarr.video/",
   "repo": "https://github.com/Radarr/Radarr",
   "title": "Radarr",
-  "base_url": "https://cdn.jsdelivr.net/gh/fabioteixe/fabio-zimaos-store@gh-pages",
+  "base_url": "https://raw.githubusercontent.com/fabioteixe/fabio-zimaos-store/gh-pages",
   "id": "com.fabioteixe.radarr",
   "version": "1.0.0",
   "categories": [

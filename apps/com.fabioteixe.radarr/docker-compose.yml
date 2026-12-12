@@ -22,7 +22,7 @@ x-casaos:
   index: /
   port_map: "17878"
   scheme: http
-  icon: https://cdn.jsdelivr.net/gh/fabioteixe/fabio-zimaos-store@gh-pages/apps/com.fabioteixe.radarr/assets/icon.svg
+  icon: https://raw.githubusercontent.com/fabioteixe/fabio-zimaos-store/gh-pages/apps/com.fabioteixe.radarr/assets/icon.svg
   title:
     en_US: Radarr
     pt_PT: Radarr

@@ -1,6 +1,6 @@
 {
   "id": "com.fabioteixe.seerr",
   "title": "Seerr",
-  "tagline": "Descoberta multimédia e gestão de pedidos.",
-  "description": "Instância independente do Seerr, com configuração isolada e porta própria. Não fica pré-ligada a instalações existentes de Jellyfin, Sonarr ou Radarr."
+  "description": "Instância independente do Seerr, com configuração isolada e porta própria. Não fica pré-ligada a instalações existentes de Jellyfin, Sonarr ou Radarr.",
+  "tagline": "Descoberta multimédia e gestão de pedidos."
 }

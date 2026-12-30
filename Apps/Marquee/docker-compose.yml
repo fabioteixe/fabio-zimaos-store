@@ -10,13 +10,27 @@ services:
         protocol: tcp
     environment:
       POSTGRES_USER: marquee
-      POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:?Define uma password segura para o PostgreSQL}"
+      POSTGRES_PASSWORD: CHANGE_ME_POSTGRES_PASSWORD
       POSTGRES_DB: marquee
-      AUTH_SECRET: "${AUTH_SECRET:?Define o AUTH_SECRET}"
+      AUTH_SECRET: CHANGE_ME_AUTH_SECRET
       AUTH_TRUST_HOST: "true"
-      MASTER_ENCRYPTION_KEY: "${MASTER_ENCRYPTION_KEY:?Define a MASTER_ENCRYPTION_KEY e guarda uma cópia}"
+      MASTER_ENCRYPTION_KEY: CHANGE_ME_MASTER_ENCRYPTION_KEY
       TZ: Europe/Lisbon
       TRUSTED_PROXY_HOPS: "0"
+    x-casaos:
+      envs:
+        - container: POSTGRES_PASSWORD
+          description:
+            en_US: Set a strong PostgreSQL password.
+            pt_PT: Define uma password forte para a base de dados PostgreSQL.
+        - container: AUTH_SECRET
+          description:
+            en_US: Set a random secret. Generate with openssl rand -base64 32.
+            pt_PT: Define uma chave aleatória. Gera com openssl rand -base64 32.
+        - container: MASTER_ENCRYPTION_KEY
+          description:
+            en_US: Set a base64 32-byte key. Back it up; losing it prevents decrypting saved service credentials.
+            pt_PT: Define uma chave base64 de 32 bytes. Guarda uma cópia; perdê-la impede recuperar as credenciais guardadas.
     volumes:
       - type: bind
         source: /DATA/AppData/FabioStore/Marquee/postgres
@@ -30,7 +44,7 @@ x-casaos:
   index: /
   port_map: "13000"
   scheme: http
-  icon: https://raw.githubusercontent.com/TimmyAmant/marquee/main/public/icon.png
+  icon: https://raw.githubusercontent.com/TimmyAmant/marquee/main/public/marquee-icon.png
   title:
     en_US: Marquee
     pt_PT: Marquee

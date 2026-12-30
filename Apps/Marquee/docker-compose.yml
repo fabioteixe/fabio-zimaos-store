@@ -1,0 +1,52 @@
+name: marquee
+services:
+  marquee:
+    image: timmyamant/marquee:latest
+    container_name: marquee
+    restart: unless-stopped
+    ports:
+      - target: 3000
+        published: "13000"
+        protocol: tcp
+    environment:
+      POSTGRES_USER: marquee
+      POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:?Define uma password segura para o PostgreSQL}"
+      POSTGRES_DB: marquee
+      AUTH_SECRET: "${AUTH_SECRET:?Define o AUTH_SECRET}"
+      AUTH_TRUST_HOST: "true"
+      MASTER_ENCRYPTION_KEY: "${MASTER_ENCRYPTION_KEY:?Define a MASTER_ENCRYPTION_KEY e guarda uma cópia}"
+      TZ: Europe/Lisbon
+      TRUSTED_PROXY_HOPS: "0"
+    volumes:
+      - type: bind
+        source: /DATA/AppData/FabioStore/Marquee/postgres
+        target: /var/lib/postgresql/data
+      - type: bind
+        source: /DATA/AppData/FabioStore/Marquee/logs
+        target: /var/log/marquee
+x-casaos:
+  id: com.fabioteixe.marquee
+  main: marquee
+  index: /
+  port_map: "13000"
+  scheme: http
+  icon: https://raw.githubusercontent.com/TimmyAmant/marquee/main/public/icon.png
+  title:
+    en_US: Marquee
+    pt_PT: Marquee
+  tagline:
+    en_US: Discover movies and TV shows and add them manually to Radarr and Sonarr.
+    pt_PT: Descobre filmes e séries e adiciona-os manualmente ao Radarr e Sonarr.
+  description:
+    en_US: Self-hosted media discovery dashboard for Jellyfin, Plex and Emby, with direct Radarr and Sonarr integration. Requires POSTGRES_PASSWORD, AUTH_SECRET and MASTER_ENCRYPTION_KEY. Back up MASTER_ENCRYPTION_KEY.
+    pt_PT: Painel pessoal para descobrir filmes e séries, integrado com Jellyfin, Plex e Emby, com ligação direta ao Radarr e Sonarr. Requer POSTGRES_PASSWORD, AUTH_SECRET e MASTER_ENCRYPTION_KEY. Guarda uma cópia da MASTER_ENCRYPTION_KEY.
+  author: Fabio
+  developer: Timmy Amant
+  category: Media
+  architectures:
+    - amd64
+    - arm64
+  version: "0.77.2"
+  website: https://marqueeapp.dev/
+  repo: https://github.com/TimmyAmant/marquee
+  docs: https://github.com/TimmyAmant/marquee

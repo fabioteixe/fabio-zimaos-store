@@ -1,0 +1,24 @@
+{
+  "tagline": "Discover movies and TV shows and add them manually to Radarr and Sonarr.",
+  "description": "Self-hosted media discovery dashboard for Jellyfin, Plex and Emby, with direct Radarr and Sonarr integration. Requires POSTGRES_PASSWORD, AUTH_SECRET and MASTER_ENCRYPTION_KEY. Back up MASTER_ENCRYPTION_KEY.",
+  "author": "Fabio",
+  "developer": "Timmy Amant",
+  "category": "Media",
+  "architectures": [
+    "amd64"
+  ],
+  "website": "https://marqueeapp.dev/",
+  "repo": "https://github.com/TimmyAmant/marquee",
+  "docs": "https://github.com/TimmyAmant/marquee",
+  "title": "Marquee",
+  "base_url": "https://raw.githubusercontent.com/fabioteixe/fabio-zimaos-store/gh-pages",
+  "id": "com.fabioteixe.marquee",
+  "version": "0.77.2",
+  "categories": [
+    "media"
+  ],
+  "min_memory": 0,
+  "min_image_size": {
+    "amd64": 824031238
+  }
+}

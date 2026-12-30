@@ -2,43 +2,48 @@
   "apps": [
     {
       "id": "com.fabioteixe.bazarrplus",
-      "title": "Bazarr Plus",
-      "tagline": "Gestor avançado de legendas com pesquisa a pedido e automatização."
+      "tagline": "Gestor avançado de legendas com pesquisa a pedido e automatização.",
+      "title": "Bazarr Plus"
     },
     {
       "id": "com.fabioteixe.jellyfin",
-      "title": "Jellyfin",
-      "tagline": "O teu servidor multimédia pessoal."
+      "tagline": "O teu servidor multimédia pessoal.",
+      "title": "Jellyfin"
+    },
+    {
+      "id": "com.fabioteixe.marquee",
+      "tagline": "Descobre filmes e séries e adiciona-os manualmente ao Radarr e Sonarr.",
+      "title": "Marquee"
     },
     {
       "id": "com.fabioteixe.plekt",
-      "title": "Plekt",
-      "tagline": "Sincroniza o histórico de visualização entre servidores multimédia."
+      "tagline": "Sincroniza o histórico de visualização entre servidores multimédia.",
+      "title": "Plekt"
     },
     {
       "id": "com.fabioteixe.prowlarr",
-      "title": "Prowlarr",
-      "tagline": "Gestor de indexadores para o ecossistema *arr."
+      "tagline": "Gestor de indexadores para o ecossistema *arr.",
+      "title": "Prowlarr"
     },
     {
       "id": "com.fabioteixe.radarr",
-      "title": "Radarr",
-      "tagline": "Gestor de coleções de filmes."
+      "tagline": "Gestor de coleções de filmes.",
+      "title": "Radarr"
     },
     {
       "id": "com.fabioteixe.seerr",
-      "title": "Seerr",
-      "tagline": "Descoberta multimédia e gestão de pedidos."
+      "tagline": "Descoberta multimédia e gestão de pedidos.",
+      "title": "Seerr"
     },
     {
       "id": "com.fabioteixe.sonarr",
-      "title": "Sonarr",
-      "tagline": "Gestor de coleções de séries de televisão."
+      "tagline": "Gestor de coleções de séries de televisão.",
+      "title": "Sonarr"
     },
     {
       "id": "com.fabioteixe.uptimekuma",
-      "title": "Uptime Kuma",
-      "tagline": "Monitorização de serviços autoalojada."
+      "tagline": "Monitorização de serviços autoalojada.",
+      "title": "Uptime Kuma"
     }
   ]
 }

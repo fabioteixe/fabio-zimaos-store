@@ -1,0 +1,6 @@
+{
+  "id": "com.fabioteixe.marquee",
+  "title": "Marquee",
+  "description": "Painel pessoal para descobrir filmes e séries, integrado com Jellyfin, Plex e Emby, com ligação direta ao Radarr e Sonarr. Requer POSTGRES_PASSWORD, AUTH_SECRET e MASTER_ENCRYPTION_KEY. Guarda uma cópia da MASTER_ENCRYPTION_KEY.",
+  "tagline": "Descobre filmes e séries e adiciona-os manualmente ao Radarr e Sonarr."
+}

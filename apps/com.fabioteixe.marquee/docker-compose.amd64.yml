@@ -1,0 +1,37 @@
+name: marquee
+services:
+  marquee:
+    image: timmyamant/marquee:latest@sha256:d993317792a8369d615c863f1302fbb4386de8d1f752c83940eef945168d5011
+    container_name: marquee
+    restart: unless-stopped
+    ports:
+      - target: 3000
+        published: "13000"
+        protocol: tcp
+    environment:
+      POSTGRES_USER: marquee
+      POSTGRES_PASSWORD: CHANGE_ME_POSTGRES_PASSWORD
+      POSTGRES_DB: marquee
+      AUTH_SECRET: CHANGE_ME_AUTH_SECRET
+      AUTH_TRUST_HOST: "true"
+      MASTER_ENCRYPTION_KEY: CHANGE_ME_MASTER_ENCRYPTION_KEY
+      TZ: Europe/Lisbon
+      TRUSTED_PROXY_HOPS: "0"
+    volumes:
+      - type: bind
+        source: /DATA/AppData/FabioStore/Marquee/postgres
+        target: /var/lib/postgresql/data
+      - type: bind
+        source: /DATA/AppData/FabioStore/Marquee/logs
+        target: /var/log/marquee
+x-casaos:
+  id: com.fabioteixe.marquee
+  main: marquee
+  index: /
+  port_map: "13000"
+  scheme: http
+  icon: https://raw.githubusercontent.com/fabioteixe/fabio-zimaos-store/gh-pages/apps/com.fabioteixe.marquee/assets/icon.png
+  title:
+    en_US: Marquee
+    pt_PT: Marquee
+  version: "0.77.2"

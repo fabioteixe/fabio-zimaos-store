@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "updated_at": "2026-12-12T12:24:50Z",
-  "app_count": 8,
+  "updated_at": "2026-12-30T11:55:36Z",
+  "app_count": 9,
   "base_url": "https://raw.githubusercontent.com/fabioteixe/fabio-zimaos-store/gh-pages",
   "apps": [
     {
@@ -21,7 +21,7 @@
       "thumbnail": "",
       "compose_url": "/apps/com.fabioteixe.bazarrplus/docker-compose.yml",
       "meta_url": "/apps/com.fabioteixe.bazarrplus/meta.json",
-      "content_hash": "d407d81b",
+      "content_hash": "6e2d03c8",
       "version": "1.0.0"
     },
     {
@@ -43,6 +43,26 @@
       "meta_url": "/apps/com.fabioteixe.jellyfin/meta.json",
       "content_hash": "88a9dbe7",
       "version": "1.0.0"
+    },
+    {
+      "id": "com.fabioteixe.marquee",
+      "title": "Marquee",
+      "tagline": "Discover movies and TV shows and add them manually to Radarr and Sonarr.",
+      "category": "Media",
+      "categories": [
+        "media"
+      ],
+      "author": "Fabio",
+      "developer": "Timmy Amant",
+      "architectures": [
+        "amd64"
+      ],
+      "icon": "/apps/com.fabioteixe.marquee/assets/icon.png",
+      "thumbnail": "",
+      "compose_url": "/apps/com.fabioteixe.marquee/docker-compose.yml",
+      "meta_url": "/apps/com.fabioteixe.marquee/meta.json",
+      "content_hash": "89d0c505",
+      "version": "0.77.2"
     },
     {
       "id": "com.fabioteixe.plekt",
@@ -81,7 +101,7 @@
       "thumbnail": "",
       "compose_url": "/apps/com.fabioteixe.prowlarr/docker-compose.yml",
       "meta_url": "/apps/com.fabioteixe.prowlarr/meta.json",
-      "content_hash": "d1e44da2",
+      "content_hash": "f6ccc890",
       "version": "1.0.0"
     },
     {
@@ -101,7 +121,7 @@
       "thumbnail": "",
       "compose_url": "/apps/com.fabioteixe.radarr/docker-compose.yml",
       "meta_url": "/apps/com.fabioteixe.radarr/meta.json",
-      "content_hash": "0d58b918",
+      "content_hash": "35332c8b",
       "version": "1.0.0"
     },
     {
@@ -141,7 +161,7 @@
       "thumbnail": "",
       "compose_url": "/apps/com.fabioteixe.sonarr/docker-compose.yml",
       "meta_url": "/apps/com.fabioteixe.sonarr/meta.json",
-      "content_hash": "33cca485",
+      "content_hash": "db589286",
       "version": "1.0.0"
     },
     {

@@ -1,7 +1,7 @@
 name: fabio-store-bazarr-plus
 services:
   bazarr:
-    image: ghcr.io/lavx/bazarr:latest@sha256:64c2c60f8b42dfdff65dd1442354c613486b0fd227ef5a1ec763e39fb83886a4
+    image: ghcr.io/lavx/bazarr:latest@sha256:f845350a37f2f9586900583c7d5747325fd119b31072f13c476f3d4797ffcb51
     container_name: fabio-store-bazarr-plus
     environment:
       PUID: "1000"

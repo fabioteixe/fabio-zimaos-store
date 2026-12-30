@@ -59,7 +59,6 @@ x-casaos:
   category: Media
   architectures:
     - amd64
-    - arm64
   version: "0.77.2"
   website: https://marqueeapp.dev/
   repo: https://github.com/TimmyAmant/marquee
